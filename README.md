@@ -1,6 +1,6 @@
 # Nordline
 
-[English demo](https://jeyndd.github.io/nordline/?lang=en) · [Демо на русском](https://jeyndd.github.io/nordline/?lang=ru)
+[Демо українською](https://jeyndd.github.io/nordline/?lang=uk) · [English demo](https://jeyndd.github.io/nordline/?lang=en) · [Демо на русском](https://jeyndd.github.io/nordline/?lang=ru)
 
 Interactive portfolio site for a fictional international freight forwarder. Compare routes and prices, book a demo shipment, then open **My account** and choose **Dispatcher** to update its status. Try tracking **NL-248601** for a ready-made example.
 
